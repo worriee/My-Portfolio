@@ -471,7 +471,7 @@ export default function App() {
         )}
 
         <div
-          className="absolute bottom-0 left-0 h-0.5 w-full bg-slate-300 dark:bg-white/20"
+          className="absolute top-0 left-0 h-0.5 w-full bg-slate-300 dark:bg-white/20"
           aria-hidden="true"
         >
           <div
