@@ -22,6 +22,8 @@ const SKILL_GROUPS = [
       "Java",
       "Python",
       "PostgreSQL",
+      "mySQL",
+      "SQLite"
     ],
   },
   {
@@ -36,13 +38,14 @@ const SKILL_GROUPS = [
       "Vercel",
       "Render",
       "Supabase",
+      "Neon",
       "Resend",
       "Upstash",
     ],
   },
   {
     title: "AI / WORKFLOW",
-    items: ["Deepseek", "GLM", "Kimi", "OpenCode CLI", "Pi"],
+    items: ["Deepseek", "GLM", "Kimi", "OpenCode", "Pi"],
   },
 ];
 
@@ -61,22 +64,22 @@ const PROJECTS = [
     demo: "https://tuon-ai.vercel.app",
   },
   {
-    title: "UVE Workflow",
+    title: "UVE",
     tags: ["AI", "WORKFLOW", "TEMPLATE"],
     summary:
       "Structured AI coding workflow template with persistent memory, 8 specialized personas, and one-command session recovery.",
     bullets: [
-      "7 markdown memory layers with automatic archival",
-      "8 modular AI personas + manual trigger flags",
+      "6 memory layers with automatic archival",
+      "8 AI personas + manual trigger flags",
       "Workspace-level isolation — no cross-project context leaks",
     ],
-    repo: "https://github.com/worriee/uveworkflow",
+    repo: "https://github.com/worriee/uve",
   },
   {
     title: "Pi-Worrie",
     tags: ["PI", "AI", "CLI"],
     summary:
-      "Personal Pi CLI extension suite — semi-automated version of my UVE workflow, installable in one command.",
+      "Personal Pi CLI extension suite — semi-automated version of my UVE, installable in one command.",
     bullets: [
       "Persona skills: /plan, /coder, /orchestrator, /orch-full 11-stage pipeline",
       "Subagents with single, parallel, chain, and background modes",
@@ -135,7 +138,7 @@ const CONTACTS = [
     label: "Julry M.",
     href: "https://www.instagram.com/itz.jmworrie/",
   },
-  { src: github, label: "Worriee", href: "https://github.com/worriee" },
+  { src: github, label: "worriee", href: "https://github.com/worriee" },
   {
     src: linkedin,
     label: "Julry Mahilum",
@@ -597,10 +600,10 @@ export default function App() {
             <h2 className="text-xl md:text-2xl text-slate-700 mt-8 leading-relaxed max-w-3xl dark:text-slate-300">
               <p>
                 I make full-stack web and mobile apps (PWA) with AI integration.
-                I integrate AI model APIs: Gemini or any OpenAI-compatible
-                provider directly into products. I created my workflow tools
-                (eg. uveworkflow, pi-worrie). I use them heavily to ship faster
-                while learning.
+                I integrate AI model APIs or any OpenAI-compatible
+                provider directly into products. I created my workflow tools (uve &
+                pi-worrie). I use them heavily to ship faster while learning. I
+                also make bash scripts to automate my repititive tasks.
               </p>
             </h2>
           </div>
